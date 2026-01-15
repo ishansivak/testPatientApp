@@ -1,0 +1,13 @@
+# Dependencies
+/node_modules
+/client/node_modules
+
+# Database
+/backend/clinic.db
+
+# Build artifacts
+/client/build
+
+# OS-specific
+.DS_Store
+Thumbs.db
